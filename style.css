@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <style>
+        body {
+            background: #f5f6fa;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .calculator {
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            width: 320px;
+        }
+        #display {
+            width: 100%;
+            height: 48px;
+            font-size: 2rem;
+            margin-bottom: 18px;
+            text-align: right;
+            padding: 8px 12px;
+            border: 1px solid #dcdde1;
+            border-radius: 8px;
+            background: #f1f2f6;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+        .button {
+            padding: 18px 0;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 8px;
+            background: #dcdde1;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .button:active {
+            background: #a4b0be;
+        }
+        .button.operator {
+            background: #70a1ff;
+            color: #fff;
+        }
+        .button.equal {
+            background: #2ed573;
+            color: #fff;
+            grid-column: span 2;
+        }
+        .button.clear {
+            background: #ff4757;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="display" disabled />
+        <div class="buttons">
+            <button class="button clear">C</button>
+            <button class="button operator">/</button>
+            <button class="button operator">*</button>
+            <button class="button operator">-</button>
+            <button class="button">7</button>
+            <button class="button">8</button>
+            <button class="button">9</button>
+            <button class="button operator">+</button>
+            <button class="button">4</button>
+            <button class="button">5</button>
+            <button class="button">6</button>
+            <button class="button">0</button>
+            <button class="button">1</button>
+            <button class="button">2</button>
+            <button class="button">3</button>
+            <button class="button equal">=</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
